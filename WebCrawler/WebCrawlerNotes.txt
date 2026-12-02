@@ -1,0 +1,6 @@
+para ejecutar en java: javac Nombre.java && java Nombre
+
+porque java?
+porque es rápido y aunque python es ligeramente mejor, lo compensaremos cuando usemos un masking propio para mejorar el almacenamiento necesario
+
+
