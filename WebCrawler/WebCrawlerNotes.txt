@@ -1,6 +1,15 @@
-para ejecutar en java: javac Nombre.java && java Nombre
+//Miscelaneos
+**para ejecutar en java: javac Nombre.java && java Nombre**
 
+***Preguntas no tan relevantes
+
+
+//PREGUNTAS\\
 porque java?
 porque es rápido y aunque python es ligeramente mejor, lo compensaremos cuando usemos un masking propio para mejorar el almacenamiento necesario
 
+porque RequestProperty?***
+Porque necesitamos maquillar la request para que no se note que viene de un script
 
+es el Regex Pattern perfecto?
+No, no cubre a la perfección toda la sintxis de html, lo único que busca es detectar correctamente los <a> y dentro de ellos los hrefs y links, los demás nos da igual
