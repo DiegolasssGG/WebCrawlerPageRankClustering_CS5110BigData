@@ -4,9 +4,15 @@
  */
 
 public class WebCrawler {
+	
+	private static final String wikiURLPrefix = "https://en.wikipedia.org/wiki/";
+
 	public static void main(String[] args) {
-		HTMLManager manager = new HTMLManager();
-		String htmlCode = manager.getHTML("https://en.wikipedia.org/wiki/Big_data");
-		System.out.println(manager.getURLS(htmlCode));
+		String initialArticle = "Big_data";
+		HTMLManager manager = new HTMLManager(wikiURLPrefix + initialArticle);
+		for (String url : manager.getURLS()){
+			System.out.println(url);
+		}
+		System.out.println(manager.getTitle());
 	}
 }

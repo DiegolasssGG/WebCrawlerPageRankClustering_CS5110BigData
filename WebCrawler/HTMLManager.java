@@ -23,7 +23,20 @@ public class HTMLManager {
 	private static final Pattern hrefMatch = Pattern.compile(
 			"(<a((href\s*=\s*\"([^\"]*)\")|(?!href)[^>])*>)|(<!---((?!-->).)*-->)|(<[^>]*>)|([^<]+)");
 	
-	public String getHTML(String url) {
+	private static final Pattern titleMatch = Pattern.compile(
+			"<title>((?!</title>).*)</title>");
+
+	private List<String> urls;
+	
+	private String title;
+
+	public HTMLManager(String url) {
+		String htmlCode = getHTML(url);
+		this.urls = parseURLS(htmlCode);
+		this.title = parseArticleTitle(htmlCode);
+	}
+
+	private String getHTML(String url) {
 		String content = null;
 		URLConnection connection = null;
 		try {
@@ -37,17 +50,41 @@ public class HTMLManager {
 		} catch ( Exception ex ) {
 			ex.printStackTrace();
 		}
-		System.out.println(content.substring(50000, 60000));
 		return content;
 	}
 
-	public List<String> getURLS(String HTML) {
+	private List<String> parseURLS(String HTML) {
 		Matcher matcher = hrefMatch.matcher(HTML);
+		List<String> list = new ArrayList<String>();
+		String href;
+		String wikiURLMatch = "https://en.wikipedia.org/wiki/";
+		short matchLength = (short) wikiURLMatch.length();
 		while (matcher.find()) {
-			if (matcher.group(4) != null) {
-				System.out.println(matcher.group(4));
+			href = matcher.group(4);
+			if (href != null && href.length() >= matchLength && 
+					href.substring(0,matchLength).equals(wikiURLMatch)) {
+				list.add(href);
 			}
 		}
-		return null;
+		return list;
 	}
+
+	private String parseArticleTitle(String HTML) {
+		Matcher matcher = titleMatch.matcher(HTML);
+		matcher.find();
+		return trimTitle(matcher.group(1));
+	}
+
+	private String trimTitle(String title){
+		return title.substring(0, title.length() - 12);
+	}
+
+	public List<String> getURLS(){
+		return this.urls;
+	}
+
+	public String getTitle(){
+		return this.title;
+	}
+
 }
