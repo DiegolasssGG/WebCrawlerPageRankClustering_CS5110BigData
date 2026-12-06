@@ -53,9 +53,10 @@ public class WebCrawler {
 		try {
 			addArticle(initialArticle);
 			crawlThroughArticles();
-			closeFiles();
 		} catch(IOException e){
 			throw new IOException(e);
+		} finally {
+			closeFiles();
 		}
 	}
 
@@ -67,13 +68,15 @@ public class WebCrawler {
 				readerNumeration.readShort();
 				byte length = readerNumeration.readByte();
 				article = readerNumeration.readString(length);
-				addArticle(article);
+				addLink(article);
 				manager = new HTMLManager(article);
 				checkMaxArticles();
-				for (String idArticle : manager.getIDs()) {
-					addArticle(idArticle);
-					addLink(idArticle);
-					checkMaxArticles();
+				if (manager.getIDs() != null){
+					for (String idArticle : manager.getIDs()) {
+						addArticle(idArticle);
+						addLink(idArticle);
+						checkMaxArticles();
+					}
 				}
 				closeLinks();
 			}

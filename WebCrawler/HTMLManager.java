@@ -50,13 +50,16 @@ public class HTMLManager {
 			scanner.useDelimiter("\\Z");
 			content = scanner.next();
 			scanner.close();
-		} catch ( Exception ex ) {
-			ex.printStackTrace();
+		} catch (Exception ex ) {
+			// ex.printStackTrace(); // articl not found
 		}
 		return content;
 	}
 
 	private List<String> parseIDs(String HTML) {
+		if (HTML == null){
+			return null;
+		}
 		Matcher matcher = hrefMatch.matcher(HTML);
 		List<String> list = new ArrayList<String>();
 		String href;

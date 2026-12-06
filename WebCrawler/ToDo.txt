@@ -1,0 +1,3 @@
+After expansion of max_article nodes add exploration of stored nodes ignoring new nodes
+
+Clustering

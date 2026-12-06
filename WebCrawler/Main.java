@@ -11,10 +11,15 @@ import java.io.IOException;
 public class Main {
 
         public static void main(String[] args) {
-		int maxArticles = 1000;
+		int maxArticles = 10_000;
                 String initialArticle = "Big_data";
+		double startTime, endTime, total;
 		try {
+			startTime = System.currentTimeMillis();
 			WebCrawler crawler = new WebCrawler(initialArticle, maxArticles);
+			endTime = System.currentTimeMillis();
+			total = ((endTime - startTime) / 1000d);
+			System.out.println("That took " + total + " seconds");
 		} catch (IOException e) {
 			System.out.println("An IOException has occurred");
 			e.printStackTrace();
