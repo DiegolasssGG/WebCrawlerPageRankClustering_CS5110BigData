@@ -11,7 +11,7 @@ import java.io.IOException;
 public class Main {
 
         public static void main(String[] args) {
-		short maxArticles = (short) 250;
+		int maxArticles = 1000;
                 String initialArticle = "Big_data";
 		try {
 			WebCrawler crawler = new WebCrawler(initialArticle, maxArticles);

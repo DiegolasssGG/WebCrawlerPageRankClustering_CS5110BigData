@@ -44,7 +44,7 @@ class Reader {
 		try {
 			return reader.readShort();
 		} catch(EOFException eofe) {
-			return Short.MIN_VALUE;
+			return Short.MAX_VALUE;
 		} catch(IOException e) {
 			throw new IOException(e);
 		}

@@ -16,7 +16,7 @@ class NumerateArticles {
                 String article = "";
                 try {
                 	short idArticle = allArticlesReader.readShort();
-                        while (idArticle != Short.MIN_VALUE){
+                        while (idArticle != Short.MAX_VALUE){
                                 length = allArticlesReader.readByte();
                                 article = allArticlesReader.readString(length);
                                 System.out.println("" + idArticle + "-" + article);

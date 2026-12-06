@@ -35,10 +35,14 @@ public class WebCrawler {
 
 	private static short id;
 
-	public WebCrawler(String initialArticle, short maxArticles) throws IOException{
+	public WebCrawler(String initialArticle, int maxArticlesParam) throws IOException{
 		initialArticle = initialArticle;
-		this.maxArticles = (short) (Short.MIN_VALUE + 
-				((maxArticles > 0) ? maxArticles : 1));
+		if (maxArticlesParam >= Short.MAX_VALUE) {
+			maxArticlesParam = Short.MAX_VALUE * 2;
+		} else if (maxArticlesParam <= 0) {
+			maxArticlesParam = 1;
+		}
+		this.maxArticles = (short) (Short.MIN_VALUE + maxArticlesParam);
 		readerLinks = new Reader("articleLinks.bin");
 		writerLinks = new Writer("articleLinks.bin");
 		writerNumeration = new Writer("articleNumeration.bin");
@@ -59,16 +63,19 @@ public class WebCrawler {
 		try {
 			String article;
 			HTMLManager manager;
-			while (id < Short.MAX_VALUE) {
+			while (id < Short.MAX_VALUE - 1) {
 				readerNumeration.readShort();
 				byte length = readerNumeration.readByte();
 				article = readerNumeration.readString(length);
+				addArticle(article);
 				manager = new HTMLManager(article);
 				checkMaxArticles();
 				for (String idArticle : manager.getIDs()) {
-					checkMaxArticles();
 					addArticle(idArticle);
+					addLink(idArticle);
+					checkMaxArticles();
 				}
+				closeLinks();
 			}
 		} catch (IOException e) {
 			System.out.println("An error occurred while crawling through articles");
@@ -84,7 +91,8 @@ public class WebCrawler {
 			writerNumeration.writeByte((byte) article.length());
 			writerNumeration.writeString(article);
 			idMap.put(article, id++);
-		}
+		} 
+		//else { System.out.println(article + " DUPLICATE ARTICLE!!!"); }
 	}
 
 	private void closeFiles() throws IOException{
@@ -95,9 +103,16 @@ public class WebCrawler {
 	}
 
 	private void checkMaxArticles() throws MaxArticlesException {
-		if (id >= maxArticles){
+		if (id > maxArticles){
 			throw new MaxArticlesException("Max Number of Articles has been reached");
 		}
 	}
-	
+
+	private void addLink(String idArticle) {
+		writerLinks.writeShort(idMap.get(idArticle));
+	}
+
+	private void closeLinks() {
+		writerLinks.writeShort(Short.MIN_VALUE);
+	}
 }
