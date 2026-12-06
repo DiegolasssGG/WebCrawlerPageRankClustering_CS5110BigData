@@ -20,20 +20,23 @@ import java.net.URLConnection;
 
 public class HTMLManager {
 
+	private static final String wikiLink = "https://en.wikipedia.org/wiki/";
+
 	private static final Pattern hrefMatch = Pattern.compile(
-			"(<a((href\s*=\s*\"([^\"]*)\")|(?!href)[^>])*>)|(<!---((?!-->).)*-->)|(<[^>]*>)|([^<]+)");
+			"(<a((href\\s*=\\s*\"" + wikiLink
+			+ "([^\"]*)\")|(?!href)[^>])*>)|(<!---((?!-->).)*-->)|(<[^>]*>)|([^<]+)");
 	
 	private static final Pattern titleMatch = Pattern.compile(
 			"<title>((?!</title>).*)</title>");
 
-	private List<String> urls;
+	private List<String> ids;
 	
-	private String title;
+	private String articleID;
 
-	public HTMLManager(String url) {
-		String htmlCode = getHTML(url);
-		this.urls = parseURLS(htmlCode);
-		this.title = parseArticleTitle(htmlCode);
+	public HTMLManager(String articleID) {
+		String htmlCode = getHTML(wikiLink+articleID);
+		this.ids = parseIDs(htmlCode);
+		this.articleID = articleID;
 	}
 
 	private String getHTML(String url) {
@@ -53,38 +56,25 @@ public class HTMLManager {
 		return content;
 	}
 
-	private List<String> parseURLS(String HTML) {
+	private List<String> parseIDs(String HTML) {
 		Matcher matcher = hrefMatch.matcher(HTML);
 		List<String> list = new ArrayList<String>();
 		String href;
-		String wikiURLMatch = "https://en.wikipedia.org/wiki/";
-		short matchLength = (short) wikiURLMatch.length();
 		while (matcher.find()) {
 			href = matcher.group(4);
-			if (href != null && href.length() >= matchLength && 
-					href.substring(0,matchLength).equals(wikiURLMatch)) {
+			if (href != null) {
 				list.add(href);
 			}
 		}
 		return list;
 	}
 
-	private String parseArticleTitle(String HTML) {
-		Matcher matcher = titleMatch.matcher(HTML);
-		matcher.find();
-		return trimTitle(matcher.group(1));
+	public List<String> getIDs(){
+		return this.ids;
 	}
 
-	private String trimTitle(String title){
-		return title.substring(0, title.length() - 12);
-	}
-
-	public List<String> getURLS(){
-		return this.urls;
-	}
-
-	public String getTitle(){
-		return this.title;
+	public String getArticleID(){
+		return this.articleID;
 	}
 
 }
