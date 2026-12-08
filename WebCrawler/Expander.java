@@ -33,11 +33,11 @@ class Expander {
 		try {
                         String article;
                         HTMLManager manager;
-			byte length;
+			char length;
 			short fatherID = this.reader.readShort()
 				, childID;
                         while (fatherID != Short.MAX_VALUE) {
-                                length = this.reader.readByte();
+                                length = (char) (this.reader.readByte() & 0xFF);
                                 article = this.reader.readString(length);
                                 addLink(fatherID);
                                 manager = new HTMLManager(article);

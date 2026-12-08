@@ -11,7 +11,7 @@ import java.io.IOException;
 public class Main {
 
         public static void main(String[] args) {
-		int maxArticles = 500;
+		int maxArticles = 5_000;
                 String initialArticle = "Big_data";
 		double startTime, endTime, total;
 		try {

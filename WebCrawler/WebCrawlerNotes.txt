@@ -23,11 +23,16 @@ unsigned short no es un tipo nativo de java
 porque no usamos Short.MAX_VALUE y Short.MIN_VALUE?
 porque usamos esos valores para mostrar stoppoints de los archivos o EOF cases
 
+porque la longitud es byte en escritura y char en lectura?
+porque la longitud maxima del titulo de un articulo de wikipedia son 255 characteres, tras el /wiki/ pero byte no tiene version unsigned en java
+el único tipo de dato de java con version unsigned es char por eso lo usamos para la lectura junto con un mask para obtener la longitud que pasa de estar en el intervalo -128, 127 a 0, 255.
+Referencia del masking:https://stackoverflow.com/questions/4266756/can-we-make-unsigned-byte-in-java
+
 tiempos:
 5 articulos -> 2.943 segundos
 100 articulos -> 23.25 segundos
-500 articulos -> 160.544 segundos
-1_000 articulos ->
-5_000 articulos -> Sin testear
+500 articulos -> 160.544 segundos (9_487 to non leaf edges)
+1_000 articulos -> 337.987 segundos (44_829 to non leaf edges)
+5_000 articulos -> 1998.7 segundos (365657 to non leaf edges)
 10_000 articulos -> Sin testear
 65_533 articulos -> Sin testear

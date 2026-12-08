@@ -1,3 +1,9 @@
-After expansion of max_article nodes add exploration of stored nodes ignoring new nodes
+Exception in thread "main" java.lang.NegativeArraySizeException: -126
+        at java.base/java.lang.AbstractStringBuilder.<init>(AbstractStringBuilder.java:101)
+        at java.base/java.lang.StringBuilder.<init>(StringBuilder.java:119)
+        at Reader.readString(Reader.java:75)
+        at Expander.expand(Expander.java:41)
+        at WebCrawler.<init>(WebCrawler.java:62)
+        at Main.main(Main.java:19)
 
 Clustering

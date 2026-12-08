@@ -73,10 +73,10 @@ public class WebCrawler {
 		try {
 			String article;
 			HTMLManager manager;
-			byte length;
+			char length;
 			while (id < Short.MAX_VALUE - 1) {
 				readerNumeration.readShort();
-				length = readerNumeration.readByte();
+				length = (char) (readerNumeration.readByte() & 0xFF);
 				article = readerNumeration.readString(length);
 				addLink(article);
 				manager = new HTMLManager(article);
