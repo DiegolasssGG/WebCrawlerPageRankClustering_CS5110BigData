@@ -1,0 +1,54 @@
+graph G {
+  layout=neato;
+  overlap=false;
+  splines=true;
+  node [shape=ellipse, style=filled, fontname="Arial", fontsize=12];
+  edge [color=gray50, penwidth=1.5];
+
+  subgraph cluster_0 {
+    label="Cluster 1";
+    style=filled;
+    color="lightblue";
+    fillcolor="lightblue";
+    penwidth=2;
+    "A1" [fillcolor="lightblue"];
+    "A2" [fillcolor="lightblue"];
+    "A3" [fillcolor="lightblue"];
+    "A4" [fillcolor="lightblue"];
+    "A5" [fillcolor="lightblue"];
+  }
+
+  subgraph cluster_1 {
+    label="Cluster 2";
+    style=filled;
+    color="lightgoldenrod1";
+    fillcolor="lightgoldenrod1";
+    penwidth=2;
+    "B1" [fillcolor="lightgoldenrod1"];
+    "B2" [fillcolor="lightgoldenrod1"];
+    "B3" [fillcolor="lightgoldenrod1"];
+    "B4" [fillcolor="lightgoldenrod1"];
+    "B5" [fillcolor="lightgoldenrod1"];
+  }
+  "A1" -- "A2";
+  "A1" -- "A3";
+  "A1" -- "A4";
+  "A1" -- "A5";
+  "A2" -- "A3";
+  "A2" -- "A4";
+  "A2" -- "A5";
+  "A3" -- "A4";
+  "A3" -- "A5";
+  "A4" -- "A5";
+  "B1" -- "B2";
+  "B1" -- "B3";
+  "B1" -- "B4";
+  "B1" -- "B5";
+  "B2" -- "B3";
+  "B2" -- "B4";
+  "B2" -- "B5";
+  "B3" -- "B4";
+  "B3" -- "B5";
+  "B4" -- "B5";
+  "A3" -- "B3" [color=red, penwidth=3];
+}

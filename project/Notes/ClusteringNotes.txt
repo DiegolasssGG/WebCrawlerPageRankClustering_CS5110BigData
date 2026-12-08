@@ -1,0 +1,22 @@
+//Miscelaneos
+
+**para ejecutar en java: javac Nombre.java && java Nombre**
+
+***Preguntas no tan relevantes
+
+para compilar javac -cp "ruta/lib/*" archivo.java y para ejecutar java -cp ".:ruta/lib/*" archivo
+para visualizar el .dot generado:
+instalar graphviz: sudo apt install graphviz
+para ejecutar dot -Tpng clusters.dot -o clusters.png o dot -Tsvg clusters.dot -o clusters.svg
+instalar xdg-utils: sudo apt install xdg-utils
+para ejecutar xdg-open clusters.png
+
+desde el directorio padre de project ejecutar javac -cp "project/lib/*" $(find . -name "*.java")
+
+//PREGUNTAS\\
+que metodo va a ser usado?
+como al final va a haber 5k nodos y unos 500k edges vamos a usar JGraphT (LabelPropagationClustering) ya que se trata de un grapho denso de unos 100 edges por nodo.
+no es un gran sistema ya que los links y las numeraciones en total son 1.5MB (1.3MB de links y 207kB de numeraciones)
+JGraphT
+https://jgrapht.org/
+https://www.baeldung.com/jgrapht
