@@ -22,6 +22,7 @@ class LinksReader{
 		Reader linksReader = new Reader("articleLinks.bin");
 		short link = 0;
 		List<Short> list;
+		int totalEdgesToNonLeafs = 0;
 		try {
 			short id = linksReader.readShort();
 			while (id != Short.MAX_VALUE){
@@ -31,8 +32,9 @@ class LinksReader{
 				while(link != Short.MIN_VALUE && link != Short.MAX_VALUE){
 					System.out.print(link+",");
 					link = linksReader.readShort();
-					if(link < id){
+					if(link < id && link != Short.MIN_VALUE){
 						list.add(link);
+						totalEdgesToNonLeafs++;
 					}
 				}
 				System.out.println(list);
@@ -43,6 +45,8 @@ class LinksReader{
 			System.out.println("Reading finalized");
 		} catch (IOException e) {
 			System.out.println("An error occurred while reading");
+		} finally {
+			System.out.println("Total edges to non leafs:" + totalEdgesToNonLeafs);
 		}
 	}
 

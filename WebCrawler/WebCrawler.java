@@ -49,10 +49,19 @@ public class WebCrawler {
 		readerNumeration = new Reader("articleNumeration.bin");
 		idMap = new HashMap<>();
 		id = Short.MIN_VALUE + 1;		
+		Expander expander;
 
 		try {
 			addArticle(initialArticle);
+
+			//First we crawl throught the articles
 			crawlThroughArticles();
+
+			//Then we connect the nodes
+			expander = new Expander(idMap, readerNumeration, writerLinks);
+			expander.expand();
+			
+
 		} catch(IOException e){
 			throw new IOException(e);
 		} finally {
@@ -64,9 +73,10 @@ public class WebCrawler {
 		try {
 			String article;
 			HTMLManager manager;
+			byte length;
 			while (id < Short.MAX_VALUE - 1) {
 				readerNumeration.readShort();
-				byte length = readerNumeration.readByte();
+				length = readerNumeration.readByte();
 				article = readerNumeration.readString(length);
 				addLink(article);
 				manager = new HTMLManager(article);
