@@ -20,3 +20,6 @@ no es un gran sistema ya que los links y las numeraciones en total son 1.5MB (1.
 JGraphT
 https://jgrapht.org/
 https://www.baeldung.com/jgrapht
+
+porque pseudograph?
+porque suportea self-loops y multiple edges between same pair of vertices
