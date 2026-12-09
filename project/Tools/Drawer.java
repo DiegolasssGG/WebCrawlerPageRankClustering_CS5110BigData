@@ -24,49 +24,107 @@ public class Drawer{
 
 	public Drawer(List<Set<String>> clustersParam) {
 		this.colors = new String[]{
-			"lightblue",
-			"lightgoldenrod1",
-			"lightpink",
-			"lightgreen",
-			"plum"
+		    "red",
+		    "blue",
+		    "limegreen",
+		    "gold",
+		    "darkorange",
+		    "magenta",
+		    "cyan",
+		    "purple",
+		    "coral",
+		    "forestgreen",
+		    "royalblue",
+		    "hotpink",
+		    "yellow",
+		    "darkviolet",
+		    "turquoise",
+		    "chocolate",
+		    "crimson",
+		    "dodgerblue",
+		    "chartreuse",
+		    "darkgoldenrod",
+		    "deeppink",
+		    "darkcyan",
+		    "indigo",
+		    "orangered",
+		    "mediumseagreen",
+		    "slateblue",
+		    "tomato",
+		    "springgreen",
+		    "darkorchid",
+		    "sienna",
+		    "deepskyblue",
+		    "olive",
+		    "mediumvioletred",
+		    "steelblue",
+		    "greenyellow",
+		    "firebrick",
+		    "darkturquoise",
+		    "peru",
+		    "mediumblue",
+		    "salmon",
+		    "darkgreen",
+		    "orchid",
+		    "goldenrod",
+		    "teal",
+		    "blueviolet",
+		    "sandybrown",
+		    "mediumspringgreen",
+		    "indianred",
+		    "cadetblue",
+		    "plum",
+		    "olivedrab",
+		    "lightsalmon",
+		    "mediumpurple",
+		    "darkseagreen",
+		    "saddlebrown",
+		    "aquamarine",
+		    "mediumorchid",
+		    "darkslateblue",
+		    "khaki",
+		    "palevioletred",
+		    "peru",
+		    "mediumaquamarine",
+		    "darkred"
 		};
 		this.clusters = clustersParam;
 	}
 
 	public void draw() throws IOException{
-		try (FileWriter writer = new FileWriter("project/drawings/clusters.dot")) {
-			writer.write("graph G {\n");
+                try (FileWriter writer = new FileWriter("../project/drawings/clusters.dot")) {
+                        writer.write("graph G {\n");
 
-			writer.write(" layout=neato;\n");
-			writer.write(" overlap=false;\n");
-			writer.write(" spline=true;\n");
-			writer.write("  node [shape=ellipse, style=filled, "
-					+ "fontname=\"Arial\", fontsize=12];\n");
-            		writer.write("  edge [color=gray50, penwidth=1.5];\n");
-	
-			for (int i = 0; i < clusters.size(); i++) {
+                        writer.write(" layout=neato;\n");
+                        writer.write(" overlap=false;\n");
+                        writer.write(" spline=true;\n");
+                        writer.write("  node [shape=ellipse, style=filled, "
+                                        + "fontname=\"Arial\", fontsize=12];\n");
+                        writer.write("  edge [color=gray50, penwidth=1.5];\n");
 
-        		        String color = this.colors[i % this.colors.length];
+                        for (int i = 0; i < clusters.size(); i++) {
 
-                		writer.write("\n  subgraph cluster_" + i + " {\n");
+                                String color = this.colors[i % this.colors.length];
 
-                		writer.write("    label=\"Cluster " + (i + 1) + "\";\n");
-                		writer.write("    style=filled;\n");
-                		writer.write("    color=\"" + color + "\";\n");
-                		writer.write("    fillcolor=\"" + color + "\";\n");
-                		writer.write("    penwidth=2;\n");
-		
-        		        for (String nodo : clusters.get(i)) {
+                                writer.write("\n  subgraph cluster_" + i + " {\n");
 
-                    			writer.write(
-                        			"    \"" + nodo + "\" "
-                        			+ "[fillcolor=\"" + color + "\"];\n"
-                    			);
-                		}
-                		writer.write("  }\n");
-			}
-			writer.write("}\n");
-            	}
-		System.out.println("\nArchivo clusters.dot generado.");
-	}
+                                writer.write("    label=\"Cluster " + (i + 1) + "\";\n");
+                                writer.write("    style=filled;\n");
+                                writer.write("    color=\"" + color + "\";\n");
+                                writer.write("    fillcolor=\"" + color + "\";\n");
+                                writer.write("    penwidth=2;\n");
+
+                                for (String nodo : clusters.get(i)) {
+
+                                        writer.write(
+                                                "    \"" + nodo + "\" "
+                                                + "[fillcolor=\"" + color + "\"];\n"
+                                        );
+                                }
+                                writer.write("  }\n");
+                        }
+                        writer.write("}\n");
+                }
+                System.out.println("\nArchivo clusters.dot generado.");
+        }
 }

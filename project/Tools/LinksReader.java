@@ -19,8 +19,12 @@ import java.util.ArrayList;
 class LinksReader{
 
 	public static void main(String[] args){
-
-		Reader linksReader = new Reader("project/binFiles/articleLinks.bin");
+		String route = "../project/binFiles/";
+		if(args.length > 0 && !args[0].equals("")){
+			route = args[0];
+		}
+		System.out.println("Reading from:" + route);
+		Reader linksReader = new Reader(route + "articleLinks.bin");
 		short link = 0;
 		List<Short> list;
 		int totalEdgesToNonLeafs = 0;

@@ -58,7 +58,7 @@ public class Cluster {
 	}
 
 	public void showClusterResults() {
-		System.out.println("Number of nodes: " + graph.vertexSet().size());
+		System.out.println("Number of nodes: " + (graph.vertexSet().size() - 1));
 		System.out.println("Number of edges: " + graph.edgeSet().size());
 		System.out.println("Number of clusters: " + clusters.size());
 	}

@@ -49,7 +49,8 @@ public class WebCrawler {
 
 	private static short id;
 
-	public WebCrawler(String initialArticle, int maxArticlesParam) throws IOException{
+	public WebCrawler(String initialArticle, int maxArticlesParam, boolean expand)
+		       	throws IOException{
 		initialArticle = initialArticle;
 		if (maxArticlesParam >= Short.MAX_VALUE) {
 			maxArticlesParam = Short.MAX_VALUE * 2;
@@ -57,10 +58,10 @@ public class WebCrawler {
 			maxArticlesParam = 1;
 		}
 		this.maxArticles = (short) (Short.MIN_VALUE + maxArticlesParam);
-		readerLinks = new Reader("project/binFiles/articleLinks.bin");
-		writerLinks = new Writer("project/binFiles/articleLinks.bin");
-		writerNumeration = new Writer("project/binFiles/articleNumeration.bin");
-		readerNumeration = new Reader("project/binFiles/articleNumeration.bin");
+		readerLinks = new Reader("../project/binFiles/articleLinks.bin");
+		writerLinks = new Writer("../project/binFiles/articleLinks.bin");
+		writerNumeration = new Writer("../project/binFiles/articleNumeration.bin");
+		readerNumeration = new Reader("../project/binFiles/articleNumeration.bin");
 		idMap = new HashMap<>();
 		id = Short.MIN_VALUE + 1;		
 		Expander expander;
@@ -72,8 +73,10 @@ public class WebCrawler {
 			crawlThroughArticles();
 
 			//Then we connect the nodes
-			expander = new Expander(idMap, readerNumeration, writerLinks);
-			expander.expand();
+			if (expand) {
+				expander = new Expander(idMap, readerNumeration, writerLinks);
+				expander.expand();
+			}
 			
 
 		} catch(IOException e){
