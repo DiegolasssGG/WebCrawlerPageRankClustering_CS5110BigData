@@ -31,11 +31,24 @@ porque la longitud maxima del titulo de un articulo de wikipedia son 255 charact
 el único tipo de dato de java con version unsigned es char por eso lo usamos para la lectura junto con un mask para obtener la longitud que pasa de estar en el intervalo -128, 127 a 0, 255.
 Referencia del masking:https://stackoverflow.com/questions/4266756/can-we-make-unsigned-byte-in-java
 
-tiempos:
-5 articulos -> 2.943 segundos
-100 articulos -> 35.243 segundos (375 to non leaf edges)
-500 articulos -> 258.912 segundos (10_401 to non leaf edges)
-1_000 articulos -> 441.717 segundos (48_701 to non leaf edges)
-5_000 articulos -> 1998.7 segundos (365_657 to non leaf edges)
-10_000 articulos -> Sin testear
-65_533 articulos -> Sin testear
+-----------------------TEST BENCHES-----------------------
+---UNEXPANDED---
+1 articulos -> 1.958 segundos (1 node, 1 non-leaf, 0 edges, 0 non to leaf edges)
+5 articulos -> 1.864 segundos (5 nodes, 1 non-leaf, 4 edges, 0 non to leaf edges)
+10 articulos -> 2.175 segundos (10 nodes, 1 non-leaf, 9 edges, 0 non to leaf edges)
+50 articulos -> 2.94 segundos (50 nodes, 1 non-leaf, 50 edges, 0 non to leaf edges)
+100 articulos -> 4.384 segundos (100 nodes, 1 non-leaf, 104 edges, 0 non to leaf edges)
+500 articulos -> 16.422 segundos (500 nodes, 2 non-leaf, 769 edges, 1 non to leaf edges)
+1_000 articulos -> 25.182 segundos (1000 nodes, 3 non-leaf, 1548 edges, 7 non to leaf edges)
+5_000 articulos -> 140.708 segundos (5000 nodes, 27 non-leaf, 8928 edges, 29 non to leaf edges)
+10_000 articulos -> 263.453 segundos (10000 nodes, 48 non-leaf, 19000 edges, 79 non to leaf edges)
+---EXPANDED---
+1 articulos ->
+5 articulos ->
+10 articulos ->
+50 articulos ->
+100 articulos ->
+500 articulos ->
+1_000 articulos ->
+5_000 articulos ->
+10_000 articulos ->

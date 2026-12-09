@@ -1,0 +1,74 @@
+graph G {
+ layout=neato;
+ overlap=false;
+ spline=true;
+  node [shape=ellipse, style=filled, fontname="Arial", fontsize=12];
+  edge [color=gray50, penwidth=1.5];
+
+  subgraph cluster_0 {
+    label="Cluster 1";
+    style=filled;
+    color="red";
+    fillcolor="red";
+    penwidth=2;
+    "Big_data" [fillcolor="red"];
+  }
+
+  subgraph cluster_1 {
+    label="Cluster 2";
+    style=filled;
+    color="blue";
+    fillcolor="blue";
+    penwidth=2;
+    "Big_Data_(music_project)" [fillcolor="blue"];
+    "File:Revised_NIST_Big_Data_Taxonomy.jpg" [fillcolor="blue"];
+    "Data_set" [fillcolor="blue"];
+    "Data_processing" [fillcolor="blue"];
+    "Application_software" [fillcolor="blue"];
+    "Statistical_power" [fillcolor="blue"];
+    "False_discovery_rate" [fillcolor="blue"];
+    "Automatic_identification_and_data_capture" [fillcolor="blue"];
+    "Computer_data_storage" [fillcolor="blue"];
+    "Data_analysis" [fillcolor="blue"];
+    "Data_sharing" [fillcolor="blue"];
+    "Data_transmission" [fillcolor="blue"];
+    "Data_visualization" [fillcolor="blue"];
+    "Query_language" [fillcolor="blue"];
+    "Information_privacy" [fillcolor="blue"];
+    "Sampling_(statistics)" [fillcolor="blue"];
+    "Predictive_analytics" [fillcolor="blue"];
+    "User_behavior_analytics" [fillcolor="blue"];
+    "Data_valuation" [fillcolor="blue"];
+    "Government_database" [fillcolor="blue"];
+    "Web_search_engine" [fillcolor="blue"];
+    "Fintech" [fillcolor="blue"];
+    "Urban_informatics" [fillcolor="blue"];
+    "Business_informatics" [fillcolor="blue"];
+    "E-Science" [fillcolor="blue"];
+    "Meteorology" [fillcolor="blue"];
+    "Genomics" [fillcolor="blue"];
+    "Connectomics" [fillcolor="blue"];
+    "Mobile_device" [fillcolor="blue"];
+    "Internet_of_things" [fillcolor="blue"];
+    "Remote_sensing" [fillcolor="blue"];
+    "Digital_camera" [fillcolor="blue"];
+    "Radio-frequency_identification" [fillcolor="blue"];
+    "Wireless_sensor_networks" [fillcolor="blue"];
+    "Exabyte" [fillcolor="blue"];
+    "International_Data_Corporation" [fillcolor="blue"];
+    "Zettabyte" [fillcolor="blue"];
+    "Business_analytics" [fillcolor="blue"];
+    "Statista" [fillcolor="blue"];
+    "McKinsey_&amp;_Company" [fillcolor="blue"];
+    "Relational_database_management_system" [fillcolor="blue"];
+    "Gigabyte" [fillcolor="blue"];
+    "Data_management" [fillcolor="blue"];
+    "John_Mashey" [fillcolor="blue"];
+    "Data_acquisition" [fillcolor="blue"];
+    "Data_curation" [fillcolor="blue"];
+    "Wikipedia:Citing_sources" [fillcolor="blue"];
+    "Unstructured_data" [fillcolor="blue"];
+    "Data_integration" [fillcolor="blue"];
+    "" [fillcolor="blue"];
+  }
+}

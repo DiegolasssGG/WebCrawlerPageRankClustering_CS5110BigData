@@ -24,7 +24,29 @@ https://www.baeldung.com/jgrapht
 porque pseudograph?
 porque suportea self-loops y multiple edges between same pair of vertices
 
-probar tambien
-KSpanningTreeClustering
+probado tambien
+KSpanningTreeClustering (Clustering no comunitario resultados decepcionantes)
+GirvanNewmanClustering (No se permiten multiples edges)
 
-GirvanNewmanClustering
+
+-----------------------TEST BENCHES-----------------------
+---UNEXPANDED---
+1 articulos -> 0.461 segundos (2 clusters)
+5 articulos -> 0.601 segundos (2 clusters)
+10 articulos -> 0.58 segundos (2 clusters)
+50 articulos -> 0.868 segundos (2 clusters)
+100 articulos -> 1.278 segundos (2 clusters)
+500 articulos -> 3.269 segundos (3 clusters)
+1_000 articulos -> 10.113 segundos (8 clusters)
+5_000 articulos -> 42.755 segundos (25 clusters)
+10_000 articulos -> 97.109 segundos (40 clusters) 
+---EXPANDED---
+1 articulos ->
+5 articulos ->
+10 articulos ->
+50 articulos ->
+100 articulos ->
+500 articulos ->
+1_000 articulos ->
+5_000 articulos ->
+10_000 articulos ->
