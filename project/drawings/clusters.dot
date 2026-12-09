@@ -28,7 +28,6 @@ graph G {
     "Statistical_power" [fillcolor="blue"];
     "False_discovery_rate" [fillcolor="blue"];
     "Automatic_identification_and_data_capture" [fillcolor="blue"];
-    "Computer_data_storage" [fillcolor="blue"];
     "Data_analysis" [fillcolor="blue"];
     "Data_sharing" [fillcolor="blue"];
     "Data_transmission" [fillcolor="blue"];
@@ -46,14 +45,7 @@ graph G {
     "Business_informatics" [fillcolor="blue"];
     "E-Science" [fillcolor="blue"];
     "Meteorology" [fillcolor="blue"];
-    "Genomics" [fillcolor="blue"];
-    "Connectomics" [fillcolor="blue"];
-    "Mobile_device" [fillcolor="blue"];
     "Internet_of_things" [fillcolor="blue"];
-    "Remote_sensing" [fillcolor="blue"];
-    "Digital_camera" [fillcolor="blue"];
-    "Radio-frequency_identification" [fillcolor="blue"];
-    "Wireless_sensor_networks" [fillcolor="blue"];
     "Exabyte" [fillcolor="blue"];
     "International_Data_Corporation" [fillcolor="blue"];
     "Zettabyte" [fillcolor="blue"];
@@ -67,7 +59,6 @@ graph G {
     "Data_acquisition" [fillcolor="blue"];
     "Data_curation" [fillcolor="blue"];
     "Wikipedia:Citing_sources" [fillcolor="blue"];
-    "Unstructured_data" [fillcolor="blue"];
     "Data_integration" [fillcolor="blue"];
     "Parallel_computing" [fillcolor="blue"];
     "Relational_database" [fillcolor="blue"];
@@ -77,7 +68,6 @@ graph G {
     "Inductive_statistics" [fillcolor="blue"];
     "Nonlinear_system_identification" [fillcolor="blue"];
     "Wikipedia:RS#Questionable_sources" [fillcolor="blue"];
-    "File:Big_Data.png" [fillcolor="blue"];
     "Data_fusion" [fillcolor="blue"];
     "Small_data" [fillcolor="blue"];
     "Data_quality" [fillcolor="blue"];
@@ -120,5 +110,39 @@ graph G {
     "Memcached" [fillcolor="blue"];
     "Distributed_database" [fillcolor="blue"];
     "" [fillcolor="blue"];
+  }
+
+  subgraph cluster_2 {
+    label="Cluster 3";
+    style=filled;
+    color="limegreen";
+    fillcolor="limegreen";
+    penwidth=2;
+    "Computer_data_storage" [fillcolor="limegreen"];
+    "Remote_sensing" [fillcolor="limegreen"];
+    "Radio-frequency_identification" [fillcolor="limegreen"];
+    "Wireless_sensor_networks" [fillcolor="limegreen"];
+    "Unstructured_data" [fillcolor="limegreen"];
+    "File:Big_Data.png" [fillcolor="limegreen"];
+  }
+
+  subgraph cluster_3 {
+    label="Cluster 4";
+    style=filled;
+    color="gold";
+    fillcolor="gold";
+    penwidth=2;
+    "Genomics" [fillcolor="gold"];
+    "Digital_camera" [fillcolor="gold"];
+  }
+
+  subgraph cluster_4 {
+    label="Cluster 5";
+    style=filled;
+    color="darkorange";
+    fillcolor="darkorange";
+    penwidth=2;
+    "Connectomics" [fillcolor="darkorange"];
+    "Mobile_device" [fillcolor="darkorange"];
   }
 }
