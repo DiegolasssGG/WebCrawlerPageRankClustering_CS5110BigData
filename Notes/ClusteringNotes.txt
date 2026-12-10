@@ -41,12 +41,12 @@ GirvanNewmanClustering (No se permiten multiples edges)
 5_000 articulos -> 42.755 segundos (25 clusters)
 10_000 articulos -> 97.109 segundos (40 clusters) 
 ---EXPANDED---
-1 articulos ->
-5 articulos ->
-10 articulos ->
-50 articulos ->
-100 articulos ->
-500 articulos ->
-1_000 articulos ->
-5_000 articulos ->
-10_000 articulos ->
+1 articulos -> 1.016 segundos (2 clusters)
+5 articulos -> 1.133 segundos (2 clusters)
+10 articulos -> 1.097 segundos (4 clusters)
+50 articulos -> 2.747 segundos (7 clusters)
+100 articulos -> 2.772 segundos (13 clusters)
+500 articulos -> 23.043 segundos (4 clusters)
+1_000 articulos -> 67.55 segundos (6 clusters)
+5_000 articulos -> 263.699 segundos (14 clusters)
+10_000 articulos -> 587.717 segundos(10 clusters)

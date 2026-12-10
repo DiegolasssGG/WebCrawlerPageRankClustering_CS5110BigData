@@ -1,0 +1,114 @@
+graph G {
+ layout=neato;
+ overlap=false;
+ spline=true;
+  node [shape=ellipse, style=filled, fontname="Arial", fontsize=12];
+  edge [color=gray50, penwidth=1.5];
+
+  subgraph cluster_0 {
+    label="Cluster 1";
+    style=filled;
+    color="red";
+    fillcolor="red";
+    penwidth=2;
+    "Big_data" [fillcolor="red"];
+  }
+
+  subgraph cluster_1 {
+    label="Cluster 2";
+    style=filled;
+    color="blue";
+    fillcolor="blue";
+    penwidth=2;
+    "Big_Data_(music_project)" [fillcolor="blue"];
+    "File:Revised_NIST_Big_Data_Taxonomy.jpg" [fillcolor="blue"];
+    "Data_set" [fillcolor="blue"];
+    "Data_processing" [fillcolor="blue"];
+    "Application_software" [fillcolor="blue"];
+    "Statistical_power" [fillcolor="blue"];
+    "False_discovery_rate" [fillcolor="blue"];
+    "Automatic_identification_and_data_capture" [fillcolor="blue"];
+    "Data_sharing" [fillcolor="blue"];
+    "Data_transmission" [fillcolor="blue"];
+    "Data_visualization" [fillcolor="blue"];
+    "Query_language" [fillcolor="blue"];
+    "Sampling_(statistics)" [fillcolor="blue"];
+    "Predictive_analytics" [fillcolor="blue"];
+    "User_behavior_analytics" [fillcolor="blue"];
+    "Data_valuation" [fillcolor="blue"];
+    "Government_database" [fillcolor="blue"];
+    "Web_search_engine" [fillcolor="blue"];
+    "Fintech" [fillcolor="blue"];
+    "Urban_informatics" [fillcolor="blue"];
+    "Business_informatics" [fillcolor="blue"];
+    "E-Science" [fillcolor="blue"];
+    "Meteorology" [fillcolor="blue"];
+    "Exabyte" [fillcolor="blue"];
+    "Zettabyte" [fillcolor="blue"];
+    "Statista" [fillcolor="blue"];
+    "McKinsey_&amp;_Company" [fillcolor="blue"];
+    "Relational_database_management_system" [fillcolor="blue"];
+    "John_Mashey" [fillcolor="blue"];
+    "Data_acquisition" [fillcolor="blue"];
+    "Data_curation" [fillcolor="blue"];
+    "Wikipedia:Citing_sources" [fillcolor="blue"];
+    "Data_integration" [fillcolor="blue"];
+    "" [fillcolor="blue"];
+  }
+
+  subgraph cluster_2 {
+    label="Cluster 3";
+    style=filled;
+    color="limegreen";
+    fillcolor="limegreen";
+    penwidth=2;
+    "Computer_data_storage" [fillcolor="limegreen"];
+    "Internet_of_things" [fillcolor="limegreen"];
+    "Remote_sensing" [fillcolor="limegreen"];
+    "Radio-frequency_identification" [fillcolor="limegreen"];
+    "Wireless_sensor_networks" [fillcolor="limegreen"];
+    "Unstructured_data" [fillcolor="limegreen"];
+  }
+
+  subgraph cluster_3 {
+    label="Cluster 4";
+    style=filled;
+    color="gold";
+    fillcolor="gold";
+    penwidth=2;
+    "Data_analysis" [fillcolor="gold"];
+    "International_Data_Corporation" [fillcolor="gold"];
+    "Business_analytics" [fillcolor="gold"];
+    "Data_management" [fillcolor="gold"];
+  }
+
+  subgraph cluster_4 {
+    label="Cluster 5";
+    style=filled;
+    color="darkorange";
+    fillcolor="darkorange";
+    penwidth=2;
+    "Information_privacy" [fillcolor="darkorange"];
+    "Gigabyte" [fillcolor="darkorange"];
+  }
+
+  subgraph cluster_5 {
+    label="Cluster 6";
+    style=filled;
+    color="magenta";
+    fillcolor="magenta";
+    penwidth=2;
+    "Genomics" [fillcolor="magenta"];
+    "Digital_camera" [fillcolor="magenta"];
+  }
+
+  subgraph cluster_6 {
+    label="Cluster 7";
+    style=filled;
+    color="cyan";
+    fillcolor="cyan";
+    penwidth=2;
+    "Connectomics" [fillcolor="cyan"];
+    "Mobile_device" [fillcolor="cyan"];
+  }
+}

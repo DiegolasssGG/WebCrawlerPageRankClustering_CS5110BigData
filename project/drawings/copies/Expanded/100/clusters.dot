@@ -1,0 +1,212 @@
+graph G {
+ layout=neato;
+ overlap=false;
+ spline=true;
+  node [shape=ellipse, style=filled, fontname="Arial", fontsize=12];
+  edge [color=gray50, penwidth=1.5];
+
+  subgraph cluster_0 {
+    label="Cluster 1";
+    style=filled;
+    color="red";
+    fillcolor="red";
+    penwidth=2;
+    "Big_data" [fillcolor="red"];
+  }
+
+  subgraph cluster_1 {
+    label="Cluster 2";
+    style=filled;
+    color="blue";
+    fillcolor="blue";
+    penwidth=2;
+    "Big_Data_(music_project)" [fillcolor="blue"];
+    "File:Revised_NIST_Big_Data_Taxonomy.jpg" [fillcolor="blue"];
+    "Data_set" [fillcolor="blue"];
+    "Data_processing" [fillcolor="blue"];
+    "Application_software" [fillcolor="blue"];
+    "Data_sharing" [fillcolor="blue"];
+    "Data_transmission" [fillcolor="blue"];
+    "Data_visualization" [fillcolor="blue"];
+    "Query_language" [fillcolor="blue"];
+    "Sampling_(statistics)" [fillcolor="blue"];
+    "User_behavior_analytics" [fillcolor="blue"];
+    "Data_valuation" [fillcolor="blue"];
+    "Government_database" [fillcolor="blue"];
+    "Urban_informatics" [fillcolor="blue"];
+    "Business_informatics" [fillcolor="blue"];
+    "E-Science" [fillcolor="blue"];
+    "Meteorology" [fillcolor="blue"];
+    "Statista" [fillcolor="blue"];
+    "Gigabyte" [fillcolor="blue"];
+    "John_Mashey" [fillcolor="blue"];
+    "Data_acquisition" [fillcolor="blue"];
+    "Data_curation" [fillcolor="blue"];
+    "Wikipedia:Citing_sources" [fillcolor="blue"];
+    "Data_integration" [fillcolor="blue"];
+    "Parallel_computing" [fillcolor="blue"];
+    "Business_intelligence" [fillcolor="blue"];
+    "Descriptive_statistics" [fillcolor="blue"];
+    "Wikipedia:RS#Questionable_sources" [fillcolor="blue"];
+    "Small_data" [fillcolor="blue"];
+    "Data_quality" [fillcolor="blue"];
+    "Teradata" [fillcolor="blue"];
+    "High-throughput_computing" [fillcolor="blue"];
+    "Google" [fillcolor="blue"];
+    "Apache_Hadoop" [fillcolor="blue"];
+    "MIKE2.0_Methodology" [fillcolor="blue"];
+    "Permutation" [fillcolor="blue"];
+    "Complexity" [fillcolor="blue"];
+    "List_of_file_systems#Distributed_parallel_file_systems" [fillcolor="blue"];
+    "A/B_testing" [fillcolor="blue"];
+    "Natural_language_processing" [fillcolor="blue"];
+    "Cloud_computing" [fillcolor="blue"];
+    "Array_DBMS" [fillcolor="blue"];
+    "Massive_parallel_processing" [fillcolor="blue"];
+    "Data_mining" [fillcolor="blue"];
+    "Distributed_file_system" [fillcolor="blue"];
+    "Memcached" [fillcolor="blue"];
+    "Distributed_database" [fillcolor="blue"];
+  }
+
+  subgraph cluster_2 {
+    label="Cluster 3";
+    style=filled;
+    color="limegreen";
+    fillcolor="limegreen";
+    penwidth=2;
+    "Statistical_power" [fillcolor="limegreen"];
+    "Fintech" [fillcolor="limegreen"];
+    "Internet_of_things" [fillcolor="limegreen"];
+    "Zettabyte" [fillcolor="limegreen"];
+    "MapReduce" [fillcolor="limegreen"];
+    "Data_lake" [fillcolor="limegreen"];
+    "Database" [fillcolor="limegreen"];
+  }
+
+  subgraph cluster_3 {
+    label="Cluster 4";
+    style=filled;
+    color="gold";
+    fillcolor="gold";
+    penwidth=2;
+    "False_discovery_rate" [fillcolor="gold"];
+    "Automatic_identification_and_data_capture" [fillcolor="gold"];
+    "Predictive_analytics" [fillcolor="gold"];
+    "Inductive_statistics" [fillcolor="gold"];
+    "Nonlinear_system_identification" [fillcolor="gold"];
+    "Machine_learning" [fillcolor="gold"];
+  }
+
+  subgraph cluster_4 {
+    label="Cluster 5";
+    style=filled;
+    color="darkorange";
+    fillcolor="darkorange";
+    penwidth=2;
+    "Computer_data_storage" [fillcolor="darkorange"];
+    "Remote_sensing" [fillcolor="darkorange"];
+    "Radio-frequency_identification" [fillcolor="darkorange"];
+    "Wireless_sensor_networks" [fillcolor="darkorange"];
+    "Exabyte" [fillcolor="darkorange"];
+    "Unstructured_data" [fillcolor="darkorange"];
+    "File:Big_Data.png" [fillcolor="darkorange"];
+  }
+
+  subgraph cluster_5 {
+    label="Cluster 6";
+    style=filled;
+    color="magenta";
+    fillcolor="magenta";
+    penwidth=2;
+    "Data_analysis" [fillcolor="magenta"];
+    "Information_privacy" [fillcolor="magenta"];
+    "Web_search_engine" [fillcolor="magenta"];
+    "McKinsey_&amp;_Company" [fillcolor="magenta"];
+    "Relational_database_management_system" [fillcolor="magenta"];
+    "Rob_Kitchin" [fillcolor="magenta"];
+    "DBC_1012" [fillcolor="magenta"];
+    "XML" [fillcolor="magenta"];
+    "OLAP" [fillcolor="magenta"];
+    "Tensor" [fillcolor="magenta"];
+    "Multilinear_subspace_learning" [fillcolor="magenta"];
+    "" [fillcolor="magenta"];
+  }
+
+  subgraph cluster_6 {
+    label="Cluster 7";
+    style=filled;
+    color="cyan";
+    fillcolor="cyan";
+    penwidth=2;
+    "Genomics" [fillcolor="cyan"];
+    "Digital_camera" [fillcolor="cyan"];
+  }
+
+  subgraph cluster_7 {
+    label="Cluster 8";
+    style=filled;
+    color="purple";
+    fillcolor="purple";
+    penwidth=2;
+    "Connectomics" [fillcolor="purple"];
+    "Mobile_device" [fillcolor="purple"];
+  }
+
+  subgraph cluster_8 {
+    label="Cluster 9";
+    style=filled;
+    color="coral";
+    fillcolor="coral";
+    penwidth=2;
+    "International_Data_Corporation" [fillcolor="coral"];
+    "Business_analytics" [fillcolor="coral"];
+    "Data_management" [fillcolor="coral"];
+  }
+
+  subgraph cluster_9 {
+    label="Cluster 10";
+    style=filled;
+    color="forestgreen";
+    fillcolor="forestgreen";
+    penwidth=2;
+    "Relational_database" [fillcolor="forestgreen"];
+    "LexisNexis_Risk_Solutions" [fillcolor="forestgreen"];
+    "C++" [fillcolor="forestgreen"];
+    "CERN" [fillcolor="forestgreen"];
+    "Implementation" [fillcolor="forestgreen"];
+    "Apache_Spark" [fillcolor="forestgreen"];
+    "In-memory_processing" [fillcolor="forestgreen"];
+    "Application_server" [fillcolor="forestgreen"];
+    "Search-based_application" [fillcolor="forestgreen"];
+    "Burst_buffer" [fillcolor="forestgreen"];
+  }
+
+  subgraph cluster_10 {
+    label="Cluster 11";
+    style=filled;
+    color="royalblue";
+    fillcolor="royalblue";
+    penwidth=2;
+    "Data_fusion" [fillcolor="royalblue"];
+  }
+
+  subgraph cluster_11 {
+    label="Cluster 12";
+    style=filled;
+    color="hotpink";
+    fillcolor="hotpink";
+    penwidth=2;
+    "JSON" [fillcolor="hotpink"];
+    "Apache_Avro" [fillcolor="hotpink"];
+  }
+
+  subgraph cluster_12 {
+    label="Cluster 13";
+    style=filled;
+    color="yellow";
+    fillcolor="yellow";
+    penwidth=2;
+    "HPCC_Systems" [fillcolor="yellow"];
+  }
+}

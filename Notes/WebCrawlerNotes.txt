@@ -43,12 +43,12 @@ Referencia del masking:https://stackoverflow.com/questions/4266756/can-we-make-u
 5_000 articulos -> 140.708 segundos (5000 nodes, 27 non-leaf, 8928 edges, 29 non to leaf edges)
 10_000 articulos -> 263.453 segundos (10000 nodes, 48 non-leaf, 19000 edges, 79 non to leaf edges)
 ---EXPANDED---
-1 articulos ->
-5 articulos ->
-10 articulos ->
-50 articulos ->
-100 articulos ->
-500 articulos ->
-1_000 articulos ->
-5_000 articulos ->
-10_000 articulos ->
+1 articulos -> 2.287 segundos (1 node, 1 non-leaf, 0 edges, 0 non to leaf edges)
+5 articulos -> 2.602 segundos (5 nodes, 4 non-leaf, 10 edges, 1 non to leaf edges)
+10 articulos -> 3.884 segundos (10 nodes, 9 non-leaf, 21 edges, 2 non to leaf edges)
+50 articulos -> 19.582 segundos (50 nodes, 49 non-leaf, 300 edges, 78 non to leaf edges)
+100 articulos -> 31.316 segundos (100 nodes, 99 non-leaf, 1029 edges, 375 non to leaf edges)
+500 articulos -> 237.23 segundos (500 nodes, 499 non-leaf, 33387 edges, 10379 non to leaf edges)
+1_000 articulos -> 424.528 segundos (1000 nodes, 999 non-leaf, 99760 edges, 48717 non to leaf edges)
+5_000 articulos -> 2134.659 segundos (5000 nodes, 4999 non-leaf, 612298 edges, 355788 non to leaf edges)
+10_000 articulos -> 4719.403 segundos (10000 nodes, 9999 non-leaf, 1434994 edges, 871155 non to leaf edges)

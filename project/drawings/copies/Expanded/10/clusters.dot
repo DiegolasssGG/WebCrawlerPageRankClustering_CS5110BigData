@@ -1,0 +1,50 @@
+graph G {
+ layout=neato;
+ overlap=false;
+ spline=true;
+  node [shape=ellipse, style=filled, fontname="Arial", fontsize=12];
+  edge [color=gray50, penwidth=1.5];
+
+  subgraph cluster_0 {
+    label="Cluster 1";
+    style=filled;
+    color="red";
+    fillcolor="red";
+    penwidth=2;
+    "Big_data" [fillcolor="red"];
+  }
+
+  subgraph cluster_1 {
+    label="Cluster 2";
+    style=filled;
+    color="blue";
+    fillcolor="blue";
+    penwidth=2;
+    "Big_Data_(music_project)" [fillcolor="blue"];
+    "File:Revised_NIST_Big_Data_Taxonomy.jpg" [fillcolor="blue"];
+    "Data_set" [fillcolor="blue"];
+    "Data_processing" [fillcolor="blue"];
+    "Application_software" [fillcolor="blue"];
+    "Automatic_identification_and_data_capture" [fillcolor="blue"];
+  }
+
+  subgraph cluster_2 {
+    label="Cluster 3";
+    style=filled;
+    color="limegreen";
+    fillcolor="limegreen";
+    penwidth=2;
+    "Statistical_power" [fillcolor="limegreen"];
+    "False_discovery_rate" [fillcolor="limegreen"];
+  }
+
+  subgraph cluster_3 {
+    label="Cluster 4";
+    style=filled;
+    color="gold";
+    fillcolor="gold";
+    penwidth=2;
+    "Computer_data_storage" [fillcolor="gold"];
+    "" [fillcolor="gold"];
+  }
+}
